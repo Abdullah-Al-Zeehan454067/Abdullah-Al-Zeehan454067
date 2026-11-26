@@ -61,9 +61,37 @@
 
 ### Tools & Environments
 
-- **IDEs & Dev:** VS Code, Android Studio, PyCharm, Apache NetBeans, Code::Blocks, Arduino IDE, Google Colab, XAMPP
-- **Systems & Databases:** Oracle APEX, Ubuntu Linux, VirtualBox, Jira, Cisco Packet Tracer
-- **CAD & Electronics:** AutoCAD, Fusion 360, Proteus 8 Professional, EasyEDA, PSPICE, Quartus, Adobe Illustrator
+**IDEs & Dev**
+<p align="left">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
+  <img src="https://img.shields.io/badge/Apache%20NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white" alt="Apache NetBeans" />
+  <img src="https://img.shields.io/badge/Code%3A%3ABlocks-24292F?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Code::Blocks" />
+  <img src="https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
+</p>
+
+**Systems & Databases**
+<p align="left">
+  <img src="https://img.shields.io/badge/Oracle%20APEX-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle APEX" />
+  <img src="https://img.shields.io/badge/Ubuntu%20Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Linux" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+</p>
+
+**CAD & Electronics**
+<p align="left">
+  <img src="https://img.shields.io/badge/AutoCAD-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD" />
+  <img src="https://img.shields.io/badge/Fusion%20360-FF6A00?style=for-the-badge&logo=autodesk&logoColor=white" alt="Fusion 360" />
+  <img src="https://img.shields.io/badge/Proteus%208-005596?style=for-the-badge&logo=microchip&logoColor=white" alt="Proteus 8 Professional" />
+  <img src="https://img.shields.io/badge/EasyEDA-2B7DE9?style=for-the-badge&logo=espressif&logoColor=white" alt="EasyEDA" />
+  <img src="https://img.shields.io/badge/PSPICE-EE3B24?style=for-the-badge&logo=electron&logoColor=white" alt="PSPICE" />
+  <img src="https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Quartus" />
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" alt="Adobe Illustrator" />
+</p>
 
 ---
 
