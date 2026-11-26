@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" width="100%" height="190">
+  <defs>
+    <path id="lfrTrack" d="M 110 95 C 110 35, 250 35, 320 95 C 390 155, 450 155, 520 95 C 590 35, 690 35, 690 95 C 690 155, 560 155, 470 95 C 380 35, 250 155, 110 95 Z"/>
+  </defs>
+
+  <!-- Arena Mat -->
+  <rect width="800" height="190" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Grid Lines -->
+  <g stroke="#21262d" stroke-width="1">
+    <line x1="0" y1="47" x2="800" y2="47"/>
+    <line x1="0" y1="95" x2="800" y2="95"/>
+    <line x1="0" y1="143" x2="800" y2="143"/>
+    <line x1="160" y1="0" x2="160" y2="190"/>
+    <line x1="320" y1="0" x2="320" y2="190"/>
+    <line x1="480" y1="0" x2="480" y2="190"/>
+    <line x1="640" y1="0" x2="640" y2="190"/>
+  </g>
+
+  <!-- Track Border & Black Line -->
+  <use href="#lfrTrack" fill="none" stroke="#30363d" stroke-width="18" stroke-linejoin="round"/>
+  <use href="#lfrTrack" fill="none" stroke="#050709" stroke-width="8" stroke-linejoin="round"/>
+
+  <!-- Header Label -->
+  <text x="20" y="24" font-family="monospace" font-weight="bold" font-size="12" fill="#58a6ff">AUTONOMOUS PID LINE FOLLOWER ROBOT (ARDUINO / ESP32 + L298N + IR ARRAY)</text>
+
+  <!-- Animated LFR Chassis -->
+  <g>
+    <!-- Wheels -->
+    <rect x="-14" y="-17" width="14" height="5" rx="2" fill="#8b949e"/>
+    <rect x="-14" y="12" width="14" height="5" rx="2" fill="#8b949e"/>
+    <!-- Main Chassis -->
+    <rect x="-18" y="-12" width="34" height="24" rx="4" fill="#1f6feb" stroke="#58a6ff" stroke-width="1.5"/>
+    <!-- L298N / Controller -->
+    <rect x="-12" y="-7" width="14" height="14" rx="2" fill="#0d1117"/>
+    <circle cx="-5" cy="0" r="2.5" fill="#3fb950">
+      <animate attributeName="opacity" values="1; 0.3; 1" dur="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Front IR Sensor Array -->
+    <rect x="15" y="-10" width="5" height="20" rx="1" fill="#21262d" stroke="#8b949e" stroke-width="1"/>
+    <circle cx="19" cy="-6" r="2" fill="#ff4d4d">
+      <animate attributeName="opacity" values="1; 0.3; 1" dur="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="19" cy="0" r="2" fill="#ff4d4d">
+      <animate attributeName="opacity" values="0.3; 1; 0.3" dur="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="19" cy="6" r="2" fill="#ff4d4d">
+      <animate attributeName="opacity" values="1; 0.3; 1" dur="0.3s" repeatCount="indefinite"/>
+    </circle>
+
+    <animateMotion dur="6s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#lfrTrack"/>
+    </animateMotion>
+  </g>
+</svg>

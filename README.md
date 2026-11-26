@@ -1,6 +1,14 @@
+<p align="center">
+  <img src="./assets/mario-banner.svg" alt="Mario Game Header Animation" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/cod-hud.svg" alt="Call of Duty Tactical HUD Animation" width="100%" />
+</p>
+
 # Abdullah-Al-Zeehan
 
-**Computer Science & Engineering Student | ML, Android, System Design & Embedded Systems**
+**Computer Science & Engineering Student | AI, ML, Android, System Design & Embedded Robotics**
 
 I am a CSE student focused on Machine Learning, Android Development, and System Design, with hands-on experience in embedded systems, robotics, and CAD modeling. I enjoy building practical software and hardware solutions from the ground up.
 
@@ -12,15 +20,47 @@ I am a CSE student focused on Machine Learning, Android Development, and System 
 
 ---
 
-### Tech Stack
+### Languages
 
-- **Languages:** C, C++, Java, Python, SQL, HTML, CSS, JavaScript, PHP
-- **Platforms & Hardware:** Android Studio, Oracle APEX, Arduino, ESP32, L298N Motor Drivers, IR / Temperature / Motion Sensors, Buck & Buck-Booster Modules, WOKWI
-- **Tools & Environments:** VS Code, PyCharm, Apache NetBeans, Code::Blocks, Google Colab, Ubuntu Linux, XAMPP, VirtualBox, Jira, Cisco Packet Tracer, AutoCAD, Fusion 360, Proteus 8 Professional, EasyEDA, PSPICE, Quartus, Adobe Illustrator
+<p align="left">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=oracle&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+</p>
+
+---
+
+### Hardware & Embedded Systems
+
+<p align="center">
+  <img src="./assets/arduino-esp32.svg" alt="Arduino and ESP32 Hardware Animation" width="100%" />
+</p>
+
+- **Microcontrollers & Drivers:** Arduino, ESP32, L298N Motor Drivers, Gear Motors
+- **Sensors & Power:** IR, Temperature & Motion Sensors, Buck & Buck-Booster Modules
+- **Robotics & Circuits:** Line Follower Robots (Arduino / ESP32), WOKWI Simulations, Electrical, Electronics & Digital Logic
+
+---
+
+### Tools & Environments
+
+- **IDEs & Dev:** VS Code, Android Studio, PyCharm, Apache NetBeans, Code::Blocks, Arduino IDE, Google Colab, XAMPP
+- **Systems & Databases:** Oracle APEX, Ubuntu Linux, VirtualBox, Jira, Cisco Packet Tracer
+- **CAD & Electronics:** AutoCAD, Fusion 360, Proteus 8 Professional, EasyEDA, PSPICE, Quartus, Adobe Illustrator
 
 ---
 
 ### Featured Projects
+
+<p align="center">
+  <img src="./assets/lfr-robot.svg" alt="Line Follower Robot Animation" width="100%" />
+</p>
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
