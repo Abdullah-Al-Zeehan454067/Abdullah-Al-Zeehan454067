@@ -9,7 +9,7 @@
 <table>
   <tr>
     <td width="170" align="center">
-      <img src="./assets/profile.jpg" alt="Abdullah-Al-Zeehan" width="150" />
+      <img src="./assets/avatar.png" alt="Abdullah-Al-Zeehan" width="150" />
     </td>
     <td>
       <h1>Abdullah-Al-Zeehan</h1>
