@@ -1,55 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" width="100%" height="190">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="100%" height="240">
   <defs>
-    <path id="lfrTrack" d="M 110 95 C 110 35, 250 35, 320 95 C 390 155, 450 155, 520 95 C 590 35, 690 35, 690 95 C 690 155, 560 155, 470 95 C 380 35, 250 155, 110 95 Z"/>
+    <!-- Actual Competition LFR Track Path: Start -> Straight -> 90deg -> S-Curve -> Hairpin -> Cross -> Finish -->
+    <path id="lfrArenaTrack" d="M 90 185 L 220 185 L 220 110 C 220 75, 290 75, 320 115 C 350 155, 420 155, 450 110 C 480 65, 560 65, 560 115 L 560 185 L 700 185 L 700 65 L 410 65 L 410 185 L 90 185 Z"/>
   </defs>
 
-  <!-- Arena Mat -->
-  <rect width="800" height="190" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <!-- Outer Frame -->
+  <rect width="800" height="240" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
 
-  <!-- Grid Lines -->
-  <g stroke="#21262d" stroke-width="1">
-    <line x1="0" y1="47" x2="800" y2="47"/>
-    <line x1="0" y1="95" x2="800" y2="95"/>
-    <line x1="0" y1="143" x2="800" y2="143"/>
-    <line x1="160" y1="0" x2="160" y2="190"/>
-    <line x1="320" y1="0" x2="320" y2="190"/>
-    <line x1="480" y1="0" x2="480" y2="190"/>
-    <line x1="640" y1="0" x2="640" y2="190"/>
+  <!-- Header Bar -->
+  <text x="20" y="24" font-family="monospace" font-weight="bold" font-size="12" fill="#58a6ff">LFR COMPETITION ARENA // PID CONTROL (90° TURNS • S-CURVES • INTERSECTION)</text>
+
+  <!-- White Competition Arena Mat -->
+  <rect x="20" y="36" width="760" height="186" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+
+  <!-- Arena Mat Grid -->
+  <g stroke="#cbd5e1" stroke-width="1" opacity="0.7">
+    <line x1="20" y1="82" x2="780" y2="82"/>
+    <line x1="20" y1="129" x2="780" y2="129"/>
+    <line x1="20" y1="176" x2="780" y2="176"/>
+    <line x1="172" y1="36" x2="172" y2="222"/>
+    <line x1="324" y1="36" x2="324" y2="222"/>
+    <line x1="476" y1="36" x2="476" y2="222"/>
+    <line x1="628" y1="36" x2="628" y2="222"/>
   </g>
 
-  <!-- Track Border & Black Line -->
-  <use href="#lfrTrack" fill="none" stroke="#30363d" stroke-width="18" stroke-linejoin="round"/>
-  <use href="#lfrTrack" fill="none" stroke="#050709" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Black Competition Line Track -->
+  <use href="#lfrArenaTrack" fill="none" stroke="#0f172a" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
 
-  <!-- Header Label -->
-  <text x="20" y="24" font-family="monospace" font-weight="bold" font-size="12" fill="#58a6ff">AUTONOMOUS PID LINE FOLLOWER ROBOT (ARDUINO / ESP32 + L298N + IR ARRAY)</text>
+  <!-- START / FINISH Checkered Gate -->
+  <g transform="translate(130, 173)">
+    <rect x="0" y="0" width="6" height="6" fill="#0f172a"/>
+    <rect x="6" y="0" width="6" height="6" fill="#ffffff"/>
+    <rect x="0" y="6" width="6" height="6" fill="#ffffff"/>
+    <rect x="6" y="6" width="6" height="6" fill="#0f172a"/>
+    <rect x="0" y="12" width="6" height="6" fill="#0f172a"/>
+    <rect x="6" y="12" width="6" height="6" fill="#ffffff"/>
+    <rect x="0" y="18" width="6" height="6" fill="#ffffff"/>
+    <rect x="6" y="18" width="6" height="6" fill="#0f172a"/>
+    <text x="-10" y="36" font-family="monospace" font-weight="bold" font-size="9" fill="#0f172a">START/FINISH</text>
+  </g>
 
-  <!-- Animated LFR Chassis -->
+  <!-- Track Feature Labels -->
+  <text x="230" y="62" font-family="monospace" font-weight="bold" font-size="9" fill="#334155">S-CURVE</text>
+  <text x="580" y="57" font-family="monospace" font-weight="bold" font-size="9" fill="#334155">90° TURN</text>
+  <text x="418" y="176" font-family="monospace" font-weight="bold" font-size="9" fill="#334155">CROSS</text>
+
+  <!-- Animated LFR Bot -->
   <g>
-    <!-- Wheels -->
-    <rect x="-14" y="-17" width="14" height="5" rx="2" fill="#8b949e"/>
-    <rect x="-14" y="12" width="14" height="5" rx="2" fill="#8b949e"/>
-    <!-- Main Chassis -->
-    <rect x="-18" y="-12" width="34" height="24" rx="4" fill="#1f6feb" stroke="#58a6ff" stroke-width="1.5"/>
-    <!-- L298N / Controller -->
-    <rect x="-12" y="-7" width="14" height="14" rx="2" fill="#0d1117"/>
-    <circle cx="-5" cy="0" r="2.5" fill="#3fb950">
-      <animate attributeName="opacity" values="1; 0.3; 1" dur="0.6s" repeatCount="indefinite"/>
+    <!-- Left & Right Gear Motor Wheels -->
+    <rect x="-15" y="-18" width="14" height="5" rx="1.5" fill="#1e293b"/>
+    <rect x="-15" y="13" width="14" height="5" rx="1.5" fill="#1e293b"/>
+    <!-- Caster Wheel (rear) -->
+    <circle cx="-17" cy="0" r="3" fill="#64748b"/>
+    <!-- Robot Chassis -->
+    <rect x="-19" y="-13" width="36" height="26" rx="4" fill="#2563eb" stroke="#0f172a" stroke-width="1.5"/>
+    <!-- Arduino / ESP32 + L298N Module -->
+    <rect x="-13" y="-8" width="16" height="16" rx="2" fill="#0f172a"/>
+    <circle cx="-5" cy="0" r="2.5" fill="#22c55e">
+      <animate attributeName="opacity" values="1; 0.25; 1" dur="0.5s" repeatCount="indefinite"/>
     </circle>
-    <!-- Front IR Sensor Array -->
-    <rect x="15" y="-10" width="5" height="20" rx="1" fill="#21262d" stroke="#8b949e" stroke-width="1"/>
-    <circle cx="19" cy="-6" r="2" fill="#ff4d4d">
-      <animate attributeName="opacity" values="1; 0.3; 1" dur="0.3s" repeatCount="indefinite"/>
+    <!-- 5-Channel Front IR Sensor Array -->
+    <rect x="16" y="-12" width="5" height="24" rx="1" fill="#0f172a"/>
+    <circle cx="20" cy="-9" r="1.6" fill="#ef4444"/>
+    <circle cx="20" cy="-4.5" r="1.6" fill="#ef4444">
+      <animate attributeName="opacity" values="1; 0.3; 1" dur="0.25s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="19" cy="0" r="2" fill="#ff4d4d">
-      <animate attributeName="opacity" values="0.3; 1; 0.3" dur="0.3s" repeatCount="indefinite"/>
+    <circle cx="20" cy="0" r="1.8" fill="#ef4444"/>
+    <circle cx="20" cy="4.5" r="1.6" fill="#ef4444">
+      <animate attributeName="opacity" values="0.3; 1; 0.3" dur="0.25s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="19" cy="6" r="2" fill="#ff4d4d">
-      <animate attributeName="opacity" values="1; 0.3; 1" dur="0.3s" repeatCount="indefinite"/>
-    </circle>
+    <circle cx="20" cy="9" r="1.6" fill="#ef4444"/>
 
-    <animateMotion dur="6s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#lfrTrack"/>
+    <animateMotion dur="9s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#lfrArenaTrack"/>
     </animateMotion>
   </g>
 </svg>

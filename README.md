@@ -6,17 +6,24 @@
   <img src="./assets/cod-hud.svg" alt="Call of Duty Tactical HUD Animation" width="100%" />
 </p>
 
-# Abdullah-Al-Zeehan
-
-**Computer Science & Engineering Student | AI, ML, Android, System Design & Embedded Robotics**
-
-I am a CSE student focused on Machine Learning, Android Development, and System Design, with hands-on experience in embedded systems, robotics, and CAD modeling. I enjoy building practical software and hardware solutions from the ground up.
+<table>
+  <tr>
+    <td width="170" align="center">
+      <img src="./assets/profile.jpg" alt="Abdullah-Al-Zeehan" width="150" />
+    </td>
+    <td>
+      <h1>Abdullah-Al-Zeehan</h1>
+      <p><strong>Computer Science &amp; Engineering Student | AI, ML, Android, System Design &amp; Embedded Robotics</strong></p>
+      <p>I am a CSE student focused on Machine Learning, Android Development, and System Design, with hands-on experience in embedded systems, robotics, and CAD modeling. I enjoy building practical software and hardware solutions from the ground up.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### Focus Areas
 - **Software & Systems:** Machine Learning, Android Development, System Design, Relational Databases
-- **Embedded & Hardware:** Arduino, ESP32, PID Robotics, Digital Logic & Circuit Design
+- **Embedded & Hardware:** Arduino, ESP32, Smart IoT Systems, PID Robotics, Digital Logic & Circuit Design
 
 ---
 
@@ -42,9 +49,13 @@ I am a CSE student focused on Machine Learning, Android Development, and System 
   <img src="./assets/arduino-esp32.svg" alt="Arduino and ESP32 Hardware Animation" width="100%" />
 </p>
 
+<p align="center">
+  <img src="./assets/esp32-smart-lift.svg" alt="ESP32 Smart Lift System Animation" width="100%" />
+</p>
+
 - **Microcontrollers & Drivers:** Arduino, ESP32, L298N Motor Drivers, Gear Motors
 - **Sensors & Power:** IR, Temperature & Motion Sensors, Buck & Buck-Booster Modules
-- **Robotics & Circuits:** Line Follower Robots (Arduino / ESP32), WOKWI Simulations, Electrical, Electronics & Digital Logic
+- **Robotics & Circuits:** Line Follower Robots (Arduino / ESP32), Smart Lift System (ESP32), WOKWI Simulations, Electrical, Electronics & Digital Logic
 
 ---
 
@@ -59,7 +70,7 @@ I am a CSE student focused on Machine Learning, Android Development, and System 
 ### Featured Projects
 
 <p align="center">
-  <img src="./assets/lfr-robot.svg" alt="Line Follower Robot Animation" width="100%" />
+  <img src="./assets/lfr-robot.svg" alt="Line Follower Robot Competition Arena Track Animation" width="100%" />
 </p>
 
 | Project | Description | Tech Stack | Link |
